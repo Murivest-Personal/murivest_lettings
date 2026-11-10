@@ -1,20 +1,24 @@
 import { Link } from 'react-router-dom';
 import { Building2, Mail, Phone, MapPin, ArrowRight } from 'lucide-react';
-import { SERVICES, SITE_CONFIG } from '@/lib/data';
+import { SERVICES } from '@/lib/data';
 import { SITE_CONFIG as SC } from '@/lib/seo';
 import { EXPLORE_GROUPS } from '@/lib/nav';
 
 export function Footer() {
   return (
-    <footer className="bg-navy-950 text-ivory-100">
+    <footer className="bg-[#123D2B] text-ivory-100">
       <div className="section-padding pt-20 pb-8">
         <div className="max-w-9xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
             <div className="lg:col-span-1">
               <Link to="/" className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 bg-gold-400 flex items-center justify-center">
-                  <Building2 className="w-5 h-5 text-navy-950" strokeWidth={2.5} />
-                </div>
+                <div className="w-10 h-10 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+              <img
+                src="/favicon.ico"
+                alt="Company Logo"
+                className="w-full h-full object-contain"
+              />
+              </div>
                 <div className="flex flex-col">
                   <span className="font-serif text-lg text-ivory-50 leading-none tracking-wide">MURIVEST</span>
                   <span className="label-text text-gold-300 leading-none mt-1" style={{ fontSize: '0.625rem' }}>LETTINGS</span>

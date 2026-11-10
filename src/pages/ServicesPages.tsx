@@ -167,7 +167,7 @@ export function ServiceDetailPage() {
       </section>
 
       {/* Next Service */}
-      <section className="section-padding py-16 bg-navy-950">
+      <section className="section-padding py-16 bg-[#123D2B]">
         <div className="max-w-9xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <div className="label-text text-gold-300 mb-2">Next Service</div>

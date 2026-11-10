@@ -53,7 +53,7 @@ export function AboutPage() {
                   loading="lazy"
                 />
               </div>
-              <div className="absolute -bottom-6 -right-6 bg-navy-950 p-6 max-w-[240px] hidden md:block">
+              <div className="absolute -bottom-6 -right-6 bg-[#123D2B] p-6 max-w-[240px] hidden md:block">
                 <div className="label-text text-gold-300 mb-2">Murivest Group Ltd</div>
                 <div className="text-sm text-ivory-200/80 leading-relaxed">Parent company and registered legal entity behind Murivest Lettings.</div>
               </div>
@@ -90,7 +90,7 @@ export function AboutPage() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="section-padding py-20 bg-navy-900 text-ivory-50">
+      <section className="section-padding py-20 bg-[#123D2B text-ivory-50">
         <div className="max-w-9xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             <div className="border-l border-gold-400/30 pl-8">
@@ -268,7 +268,7 @@ export function ContactPage() {
                 ))}
               </div>
 
-              <div className="bg-navy-950 p-8">
+              <div className="bg-[#123D2B] p-8">
                 <h3 className="font-serif text-xl text-ivory-50 mb-4">Prefer to speak directly?</h3>
                 <p className="text-sm text-ivory-200/70 leading-relaxed mb-6">
                   Our team is available during business hours to discuss your property management
@@ -426,7 +426,7 @@ export function TenantsPage() {
           </div>
 
           {/* Portal features */}
-          <div className="bg-navy-950 p-10 lg:p-12">
+          <div className="bg-[#123D2B] p-10 lg:p-12">
             <SectionHeader
               label="Tenant Portal"
               title="Everything you need, in one place"

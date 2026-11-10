@@ -102,7 +102,7 @@ export function AboutContactPage() {
                 ))}
               </div>
 
-              <div className="bg-navy-950 p-8">
+              <div className="bg-[#123D2B] p-8">
                 <h3 className="font-serif text-xl text-ivory-50 mb-4">Prefer to speak directly?</h3>
                 <p className="text-sm text-ivory-200/70 leading-relaxed mb-6">
                   Our team is available during business hours to discuss your property management

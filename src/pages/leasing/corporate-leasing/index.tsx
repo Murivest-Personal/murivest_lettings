@@ -78,7 +78,7 @@ export function LeasingCorporateLeasingPage() {
         </div>
       </section>
 
-      <section className="section-padding py-20 bg-navy-900 text-ivory-50">
+      <section className="section-padding py-20 bg-[#123D2B text-ivory-50">
         <div className="max-w-9xl mx-auto">
           <SectionHeader
             label="Key Benefits"

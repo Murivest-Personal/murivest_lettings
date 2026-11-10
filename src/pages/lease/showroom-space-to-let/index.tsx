@@ -24,7 +24,7 @@ export function LeaseShowroomSpaceToLetPage() {
         <div className="max-w-9xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
             <div>
-              <SectionHeader label="Showroom Specifications" title="Designed for display, configured for sales" />
+              <SectionHeader label="Showroom Specifications" title="Designed for display, configured to Lets" />
               <p className="text-stone-500 leading-relaxed mb-6">
                 Showroom space requires specific attributes: high visibility from main roads, generous
                 glazing for product display, adequate ceiling height for vehicle or large-item display,

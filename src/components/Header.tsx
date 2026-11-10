@@ -49,7 +49,7 @@ function ExploreMenu({ active }: { active: boolean }) {
       </button>
       {open && (
         <div id="explore-menu" className="absolute top-full -left-24 pt-4 w-[44rem] max-w-[calc(100vw-3rem)]">
-          <div className="bg-navy-900 border border-navy-700 shadow-2xl p-6 grid grid-cols-2 gap-x-8 gap-y-6 animate-fade-in">
+          <div className="bg-[#123D2B border border-navy-700 shadow-2xl p-6 grid grid-cols-2 gap-x-8 gap-y-6 animate-fade-in">
             {EXPLORE_GROUPS.map((g) => (
               <div key={g.heading}>
                 <div className="label-text text-gold-300 mb-3">{g.heading}</div>
@@ -98,15 +98,19 @@ export function Header() {
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? 'bg-navy-950/95 backdrop-blur-md shadow-lg'
-            : 'bg-navy-950/40 backdrop-blur-sm'
+            ? 'bg-[#123D2B]/95 backdrop-blur-md shadow-lg'
+            : 'bg-[#123D2B]/40 backdrop-blur-sm'
         }`}
       >
         <div className="px-6 md:px-8 xl:px-20 2xl:px-24">
           <div className="flex items-center justify-between h-20 max-w-9xl mx-auto">
             <Link to="/" className="flex items-center gap-3 group">
-              <div className="w-10 h-10 bg-gold-400 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                <Building2 className="w-5 h-5 text-navy-950" strokeWidth={2.5} />
+              <div className="w-10 h-10 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+              <img
+                src="/favicon.ico"
+                alt="Company Logo"
+                className="w-full h-full object-contain"
+              />
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-lg text-ivory-50 leading-none tracking-wide">
@@ -140,7 +144,7 @@ export function Header() {
                     </Link>
                     {servicesOpen && (
                       <div className="absolute top-full left-0 pt-4 w-72">
-                        <div className="bg-navy-900 border border-navy-700 shadow-2xl py-2 animate-fade-in">
+                        <div className="bg-[#123D2B border border-navy-700 shadow-2xl py-2 animate-fade-in">
                           {link.children.map((child) => {
                             const svc = SERVICES.find((s) => s.slug === child.path.split('/').pop());
                             return (
@@ -205,7 +209,7 @@ export function Header() {
 
       {mobileOpen && (
         <div className="fixed inset-0 z-40 lg:hidden">
-          <div className="absolute inset-0 bg-navy-950/95 backdrop-blur-md pt-20 overflow-y-auto">
+          <div className="absolute inset-0 bg-[#123D2B]/95 backdrop-blur-md pt-20 overflow-y-auto">
             <nav id="mobile-nav" aria-label="Mobile" className="section-padding py-8 flex flex-col gap-1">
               {NAV_LINKS.map((link) => (
                 <div key={link.path}>

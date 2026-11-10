@@ -55,7 +55,7 @@ export function TenantsCorporateRelocationPage() {
             </div>
           </div>
 
-          <div className="bg-navy-950 p-10 lg:p-12">
+          <div className="bg-[#123D2B] p-10 lg:p-12">
             <SectionHeader
               label="Our Process"
               title="Structured relocation, delivered at scale"

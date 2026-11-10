@@ -256,19 +256,19 @@ findDef('commercial-property', 'commercial property', 'Find Commercial Property 
   ['/find/office', '/find/retail', '/find/warehouse', '/find/industrial', '/tenants/submit-requirement']);
 findDef('office', 'office space', 'Find Office Space',
   'Find office space with Murivest Lettings. View current office listings for lease or sale and brief our team to search on your behalf.',
-  'Office floors, suites and buildings currently published, for lease or for sale.', [...OFFICE_SUB, 'Office to Buy'],
+  'Office floors, suites and buildings currently published, for lease .', [...OFFICE_SUB, 'Office to Buy'],
   ['/lease/offices-to-let', '/lease/corporate-office-space', '/sectors/office', '/tenants/submit-requirement']);
 findDef('retail', 'retail space', 'Find Retail Space',
   'Find retail space with Murivest Lettings. View current shops, showrooms and mall space and brief our team to search on your behalf.',
-  'Shops, showrooms and mall space currently published, for lease or for sale.', RETAIL_SUB,
+  'Shops, showrooms and mall space currently published, for lease .', RETAIL_SUB,
   ['/lease/retail-space-to-let', '/sectors/retail', '/tenants/submit-requirement']);
 findDef('warehouse', 'warehouse space', 'Find Warehouse Space',
   'Find warehouse space with Murivest Lettings. View current warehouse and storage listings and brief our team on your logistics requirements.',
-  'Warehouse, godown and storage premises currently published, for lease or for sale.', WH_SUB,
+  'Warehouse, godown and storage premises currently published, for lease .', WH_SUB,
   ['/lease/warehouses-to-let', '/sectors/industrial-logistics', '/find/industrial', '/tenants/submit-requirement']);
 findDef('industrial', 'industrial property', 'Find Industrial Property',
   'Find industrial property with Murivest Lettings. View current industrial listings and brief our team on your production or operational needs.',
-  'Industrial premises currently published, for lease or for sale.', IND_SUB,
+  'Industrial premises currently published, for lease .', IND_SUB,
   ['/lease/industrial-property-to-let', '/sectors/manufacturing', '/find/warehouse', '/tenants/submit-requirement']);
 
 /* ============================ MARKETS ============================ */

@@ -12,7 +12,7 @@ export const EXPLORE_GROUPS: NavGroup[] = [
   {
     heading: 'Find & lease',
     links: [
-      { label: 'Properties for lease and sale', path: '/properties' },
+      { label: 'Properties for Lease', path: '/properties' },
       { label: 'Commercial property to let', path: '/lease' },
       { label: 'Find a property', path: '/find' },
       { label: 'Submit a requirement', path: '/tenants/submit-requirement' },

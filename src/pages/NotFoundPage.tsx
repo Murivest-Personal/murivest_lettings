@@ -6,7 +6,7 @@ export function NotFoundPage() {
   return (
     <>
       <Seo title="Page Not Found" description="The page you are looking for does not exist." path="/404" noindex />
-      <div className="min-h-screen bg-navy-950 flex items-center justify-center px-6">
+      <div className="min-h-screen bg-[#123D2B] flex items-center justify-center px-6">
         <div className="text-center max-w-md">
           <div className="font-serif text-8xl text-gold-300 mb-6">404</div>
           <h1 className="font-serif text-3xl text-ivory-50 mb-4">Page not found</h1>

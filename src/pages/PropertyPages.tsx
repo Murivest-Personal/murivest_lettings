@@ -123,20 +123,20 @@ export function PropertiesIndexPage() {
 
   const chip = (active: boolean) =>
     `px-3.5 py-2 text-xs font-medium tracking-wide transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 ${
-      active ? 'bg-navy-900 text-ivory-50' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
+      active ? 'bg-[#123D2B text-ivory-50' : 'bg-stone-100 text-stone-700 hover:bg-stone-200'
     }`;
 
   return (
     <>
       <Seo
-        title="Commercial Properties for Lease and Sale | Murivest Lettings"
-        description="Browse commercial properties for lease and sale from Murivest Lettings: offices, retail, warehouse and industrial space. Filter by type, listing and availability."
+        title="Commercial Properties for Lease | Murivest Lettings"
+        description="Browse commercial Properties for Lease from Murivest Lettings: offices, retail, warehouse and industrial space. Filter by type, listing and availability."
         path="/properties"
         breadcrumbs={DIRECTORY_CRUMBS}
       />
       <PageHero
         label="Property Intelligence"
-        title="Properties for Lease & Sale"
+        title="Properties for Lease"
         subtitle="Commercial property presented as concise briefs: classification, location, size and commercial terms, with enquiries handled directly by our team."
         breadcrumbs={DIRECTORY_CRUMBS}
       />
@@ -430,7 +430,7 @@ function PropertyGallery({ property }: { property: PropertyListing }) {
             >
               <ChevronRight className="w-5 h-5" aria-hidden="true" />
             </button>
-            <span className="absolute bottom-3 right-3 bg-navy-950/80 text-ivory-50 text-xs px-2.5 py-1" aria-live="polite">
+            <span className="absolute bottom-3 right-3 bg-[#123D2B]/80 text-ivory-50 text-xs px-2.5 py-1" aria-live="polite">
               {active + 1} / {images.length}
             </span>
           </>
@@ -525,11 +525,11 @@ function NotFoundPanel({ message }: { message: string }) {
     <>
       <Seo
         title="Property not found | Murivest Lettings"
-        description="This property could not be found. Browse current commercial properties for lease and sale from Murivest Lettings, or contact our team about your requirement."
+        description="This property could not be found. Browse current commercial Properties for Lease from Murivest Lettings, or contact our team about your requirement."
         path="/properties"
         noindex
       />
-      <section className="bg-navy-950 section-padding pt-36 pb-20">
+      <section className="bg-[#123D2B] section-padding pt-36 pb-20">
         <div className="max-w-3xl mx-auto lg:mx-0" role="alert">
           <div className="label-text text-gold-300 mb-4">Property Intelligence</div>
           <h1 className="font-serif text-3xl md:text-4xl text-ivory-50 mb-4">{message}</h1>
@@ -609,8 +609,8 @@ export function PropertyDetailPage() {
         a: `The property is listed as ${property.availability.toLowerCase()}. Please confirm the current position with our team before making plans.`,
       },
       {
-        q: 'Is the property offered for lease or for sale?',
-        a: `It is offered ${property.listingType === 'sale' ? 'for sale' : 'for lease'}. ${
+        q: 'Is the property offered for lease ?',
+        a: `It is offered ${property.listingType === 'sale' ? 'to Let' : 'for lease'}. ${
           terms.kind === 'poa' ? 'Terms are available on application.' : `${terms.label}: ${terms.value}.`
         }`,
       },
@@ -711,7 +711,7 @@ export function PropertyDetailPage() {
       {faq.length > 0 && jsonLd && <JsonLd id="property-faq" data={jsonLd.faqLd} />}
 
       {/* Hero */}
-      <section className="bg-navy-950 section-padding pt-28 sm:pt-32 pb-10 lg:pb-12">
+      <section className="bg-[#123D2B] section-padding pt-28 sm:pt-32 pb-10 lg:pb-12">
         <div className="max-w-9xl mx-auto">
           <nav aria-label="Breadcrumb" className="mb-8">
             <ol className="flex flex-wrap items-center gap-2 text-xs text-stone-400">

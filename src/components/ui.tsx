@@ -38,7 +38,7 @@ export function CtaBand({
   secondaryLink?: string;
 }) {
   return (
-    <section className="bg-navy-950 section-padding py-20">
+    <section className="bg-[#123D2B] section-padding py-20">
       <div className="max-w-5xl mx-auto text-center">
         <h2 className="font-serif text-3xl md:text-4xl text-ivory-50 mb-5">{title}</h2>
         <p className="text-ivory-200/70 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">{description}</p>
@@ -80,7 +80,7 @@ export function PageHero({
   breadcrumbs?: { name: string; path: string }[];
 }) {
   return (
-    <section className="bg-navy-950 section-padding pt-32 pb-16 lg:pt-40 lg:pb-20">
+    <section className="bg-[#123D2B] section-padding pt-32 pb-16 lg:pt-40 lg:pb-20">
       <div className="max-w-9xl mx-auto">
         {breadcrumbs && (
           <nav aria-label="Breadcrumb" className="mb-6">

@@ -43,7 +43,7 @@ After changes: build PASS, typecheck still 36 errors (unchanged), lint still 947
 14. Contact form labels were not associated with inputs. FIXED (htmlFor/id/name).
 15. Mixed US date in tenant portal demo ("October 1, 2026"); remainder of copy uses UK English. package name is still "vite-react-typescript-starter". Hyphen-minus used as dashes in copy (style only).
 16. Company details consistent within the app: Murivest Group Ltd / Murivest Lettings, 0115 277 610, capital@murivest.com, Nairobi. Could not compare against murivest.com (not fetched in this audit) - verify. Postal address absent.
-17. Images: site uses no <img> content images/alt to check on live routes; only favicon.svg (also used as JSON-LD logo; a raster logo is preferred by Google).
+17. Images: site uses no <img> content images/alt to check on live routes; only favicon.ico (also used as JSON-LD logo; a raster logo is preferred by Google).
 18. JSON-LD: Organization lists telephone/email/address only from SITE_CONFIG - truthful as far as known; no ratings/reviews/partnerships claimed. No API Global partnership claims found in live routes (orphan about/partnerships not reviewed for content; check before wiring).
 19. Mobile overflow: not measured (no browser run). 
 

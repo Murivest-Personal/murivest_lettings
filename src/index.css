@@ -51,7 +51,7 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-navy-900 text-ivory-50 text-sm font-medium tracking-wide transition-all duration-300 hover:bg-navy-800 hover:shadow-lg;
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#123D2B] text-ivory-50 text-sm font-medium tracking-wide transition-all duration-300 hover:bg-navy-800 hover:shadow-lg;
   }
 
   .btn-gold {
@@ -59,7 +59,7 @@
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 border border-navy-300 text-navy-900 text-sm font-medium tracking-wide transition-all duration-300 hover:border-navy-900 hover:bg-navy-900 hover:text-ivory-50;
+    @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 border border-navy-300 text-navy-900 text-sm font-medium tracking-wide transition-all duration-300 hover:border-navy-900 hover:bg-[#123D2B] hover:text-ivory-50;
   }
 
   .btn-outline-light {

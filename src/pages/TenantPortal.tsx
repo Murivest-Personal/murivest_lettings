@@ -119,7 +119,7 @@ export function TenantPaymentsPage() {
       </div>
 
       {/* Payment Due Card */}
-      <div className="bg-navy-950 p-8 mb-8">
+      <div className="bg-[#123D2B] p-8 mb-8">
         <div className="flex items-center justify-between flex-wrap gap-6">
           <div>
             <div className="label-text text-gold-300 mb-2">Next Payment Due</div>

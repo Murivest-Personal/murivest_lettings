@@ -31,7 +31,7 @@ export function PortalLayout({ role, userName, navItems, children }: PortalLayou
     <div className="min-h-screen bg-stone-50 flex">
       {/* Sidebar */}
       <aside
-        className={`fixed lg:sticky top-0 left-0 h-screen w-72 bg-navy-950 text-ivory-100 z-40 transform transition-transform duration-300 ${
+        className={`fixed lg:sticky top-0 left-0 h-screen w-72 bg-[#123D2B] text-ivory-100 z-40 transform transition-transform duration-300 ${
           sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         }`}
       >
@@ -67,8 +67,8 @@ export function PortalLayout({ role, userName, navItems, children }: PortalLayou
                   to={item.path}
                   className={`flex items-center gap-3 px-6 py-3 text-sm transition-all duration-200 relative ${
                     active
-                      ? 'text-gold-300 bg-navy-900'
-                      : 'text-stone-400 hover:text-ivory-50 hover:bg-navy-900/50'
+                      ? 'text-gold-300 bg-[#123D2B'
+                      : 'text-stone-400 hover:text-ivory-50 hover:bg-[#123D2B/50'
                   }`}
                 >
                   {active && <div className="absolute left-0 top-0 bottom-0 w-0.5 bg-gold-400" />}
@@ -93,7 +93,7 @@ export function PortalLayout({ role, userName, navItems, children }: PortalLayou
 
       {sidebarOpen && (
         <div
-          className="fixed inset-0 bg-navy-950/60 z-30 lg:hidden"
+          className="fixed inset-0 bg-[#123D2B]/60 z-30 lg:hidden"
           onClick={() => setSidebarOpen(false)}
         />
       )}

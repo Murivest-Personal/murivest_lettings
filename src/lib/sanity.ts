@@ -124,8 +124,8 @@ function mapSanityProperty(raw: Record<string, unknown>): SanityProperty {
   const isSale =
     raw.listingType === 'sale' ||
     raw.listingType === 'for-sale' ||
-    raw.listingType === 'For Sale' ||
-    raw.transactionType === 'For Sale';
+    raw.listingType === 'to Let' ||
+    raw.transactionType === 'to Let';
 
   const priceObj = raw.price && typeof raw.price === 'object'
     ? (raw.price as { displayPrice?: string; Ksh?: string })

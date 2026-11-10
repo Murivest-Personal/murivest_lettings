@@ -193,14 +193,14 @@ export function availabilityTone(availability: string): { chip: string; dot: str
     case 'Available':
       return { chip: 'bg-forest-700 text-white', dot: 'bg-forest-300' };
     case 'Under Application':
-      return { chip: 'bg-gold-400 text-navy-950', dot: 'bg-navy-900' };
+      return { chip: 'bg-gold-400 text-navy-950', dot: 'bg-[#123D2B' };
     default:
-      return { chip: 'bg-navy-900 text-ivory-50', dot: 'bg-stone-400' };
+      return { chip: 'bg-[#123D2B text-ivory-50', dot: 'bg-stone-400' };
   }
 }
 
 export function listingTypeLabel(listingType: string): string {
-  return listingType === 'sale' ? 'For sale' : 'For lease';
+  return listingType === 'sale' ? 'to Let' : 'For lease';
 }
 
 /* --- SEO builders (real fields only) ---------------------------------------- */
@@ -226,7 +226,7 @@ export function buildSeoTitle(property: PropertyListing): string {
  * sale, location, size (if present), availability, plus a generic service tail.
  */
 export function buildMetaDescription(property: PropertyListing): string {
-  const intent = property.listingType === 'sale' ? 'for sale' : 'for lease';
+  const intent = property.listingType === 'sale' ? 'to Let' : 'for lease';
   let head = `${property.subtype} ${intent} in ${property.location}`;
   if (property.area) head += `, ${property.area}`;
   head += `. Status: ${property.availability.toLowerCase()}.`;

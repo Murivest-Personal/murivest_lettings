@@ -101,7 +101,7 @@ export function InsightsCountriesPage() {
       </section>
 
       {/* Regional Themes */}
-      <section className="section-padding py-20 lg:py-28 bg-navy-900 text-ivory-50">
+      <section className="section-padding py-20 lg:py-28 bg-[#123D2B text-ivory-50">
         <div className="max-w-9xl mx-auto">
           <SectionHeader
             label="Regional Themes"

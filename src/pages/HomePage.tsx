@@ -61,7 +61,7 @@ export function HomePage() {
       />
 
       {/* Hero */}
-      <section className="relative min-h-screen flex items-center bg-navy-950 overflow-hidden">
+      <section className="relative min-h-screen flex items-center bg-[#123D2B] overflow-hidden">
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-b from-navy-950 via-navy-950/90 to-navy-900" />
           <div
@@ -72,7 +72,7 @@ export function HomePage() {
               backgroundPosition: 'center',
             }}
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-navy-950/60" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#123D2B] via-transparent to-[#123D2B]/60" />
         </div>
 
         <div className="relative section-padding pt-32 pb-20 w-full">
@@ -176,7 +176,7 @@ export function HomePage() {
                 <Link
                   key={service.slug}
                   to={`/services/${service.slug}`}
-                  className="group bg-white p-8 transition-all duration-500 hover:bg-navy-950 hover:-translate-y-0.5"
+                  className="group bg-white p-8 transition-all duration-500 hover:bg-[#123D2B] hover:-translate-y-0.5"
                 >
                   <div className="w-12 h-12 bg-navy-50 flex items-center justify-center mb-5 transition-all duration-300 group-hover:bg-gold-400">
                     <Icon className="w-6 h-6 text-navy-700 transition-colors duration-300 group-hover:text-navy-950" />
@@ -276,7 +276,7 @@ export function HomePage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-12">
             {/* Landlord */}
-            <div className="bg-navy-950 p-10 lg:p-12 group relative overflow-hidden">
+            <div className="bg-[#123D2B] p-10 lg:p-12 group relative overflow-hidden">
               <div className="absolute top-0 right-0 w-48 h-48 bg-gold-400/5 rounded-full blur-3xl" />
               <div className="relative">
                 <div className="w-14 h-14 bg-gold-400/10 flex items-center justify-center mb-6 border border-gold-400/20">
@@ -333,7 +333,7 @@ export function HomePage() {
       </section>
 
       {/* Trust & Standards */}
-      <section className="section-padding py-20 lg:py-28 bg-navy-900 text-ivory-50">
+      <section className="section-padding py-20 lg:py-28 bg-[#123D2B text-ivory-50">
         <div className="max-w-9xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>

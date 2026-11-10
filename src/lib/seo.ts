@@ -26,7 +26,7 @@ export function generateOrganizationSchema(): GraphNode {
     name: SITE_CONFIG.legalName,
     alternateName: SITE_CONFIG.name,
     url: SITE_CONFIG.url,
-    logo: `${SITE_CONFIG.url}/favicon.svg`,
+    logo: `${SITE_CONFIG.url}/favicon.ico`,
     description: SITE_CONFIG.description,
     email: SITE_CONFIG.email,
     telephone: SITE_CONFIG.phone,
