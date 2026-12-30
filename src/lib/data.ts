@@ -305,6 +305,12 @@ export interface PropertyListing {
   description: string;
   amenities: string[];
   images: { url: string; alt: string }[];
+  broker?: {
+    name: string;
+    email: string;
+    phone: string;
+    photo: string | null;
+  } | null;
   createdAt: string;
 }
 

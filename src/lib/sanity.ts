@@ -23,6 +23,13 @@ export interface SanityPropertyImage {
 
 export type SanityAvailability = 'Available' | 'Under Application' | 'Leased' | 'Sold' | 'Coming Soon';
 
+export interface SanityBroker {
+  name: string;
+  email: string;
+  phone: string;
+  photo: string | null;
+}
+
 export interface SanityProperty {
   _id: string;
   _type: string;
@@ -43,6 +50,7 @@ export interface SanityProperty {
   description: string;
   amenities: string[];
   images: SanityPropertyImage[];
+  broker: SanityBroker | null;
   _createdAt: string;
 }
 
@@ -78,7 +86,13 @@ const propertyFields = `
   amenities,
   listingDate,
   _createdAt,
-  "images": images[]{ "url": asset->url, "alt": coalesce(alt, "") }
+  "images": images[]{ "url": asset->url, "alt": coalesce(alt, "") },
+  broker {
+    name,
+    email,
+    phone,
+    "photo": photo.asset->url
+  }
 `;
 
 function toNumber(value: unknown): number | null {
@@ -115,6 +129,17 @@ function formatSize(size: unknown): string | null {
   const fmt = (n: number) => n.toLocaleString('en-KE');
   if (min != null && max != null && min !== max) return `${fmt(min)} – ${fmt(max)} ${u}`;
   return `${fmt((min ?? max) as number)} ${u}`;
+}
+
+function mapBroker(value: unknown): SanityBroker | null {
+  if (!value || typeof value !== 'object') return null;
+  const b = value as Record<string, unknown>;
+  const name = typeof b.name === 'string' ? b.name.trim() : '';
+  const email = typeof b.email === 'string' ? b.email.trim() : '';
+  const phone = typeof b.phone === 'string' ? b.phone.trim() : '';
+  const photo = typeof b.photo === 'string' ? b.photo.trim() : '';
+  if (!name && !email && !phone) return null;
+  return { name, email, phone, photo: photo || null };
 }
 
 function mapSanityProperty(raw: Record<string, unknown>): SanityProperty {
@@ -157,6 +182,7 @@ function mapSanityProperty(raw: Record<string, unknown>): SanityProperty {
     description: (raw.description as string) || '',
     amenities: (raw.amenities as string[]) || (raw.features as string[]) || [],
     images: ((raw.images as SanityPropertyImage[]) || []).filter((img) => img?.url),
+    broker: mapBroker(raw.broker),
     _createdAt: (raw.listingDate as string) || (raw._createdAt as string),
   };
 }

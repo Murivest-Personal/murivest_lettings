@@ -158,6 +158,7 @@ export function sanityToListing(p: SanityProperty): PropertyListing {
     description: p.description,
     amenities: p.amenities,
     images: p.images,
+    broker: p.broker,
     createdAt: p._createdAt,
   };
 }
